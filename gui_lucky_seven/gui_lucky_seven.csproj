@@ -32,13 +32,11 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
-
-<ItemGroup>
-  <Content Include="Images\slot_icons\**\*.png">
-    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-  </Content>
-</ItemGroup>
-
+  <ItemGroup>
+    <Content Include="Images\slot_icons\**\*.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -59,11 +57,11 @@
     <Compile Include="AddWallet.Designer.cs">
       <DependentUpon>AddWallet.cs</DependentUpon>
     </Compile>
-    <Compile Include="Form1.cs">
+    <Compile Include="SlotMachine.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="SlotMachine.Designer.cs">
+      <DependentUpon>SlotMachine.cs</DependentUpon>
     </Compile>
     <Compile Include="InsertMoneyForm.cs">
       <SubType>Form</SubType>
@@ -76,8 +74,8 @@
     <EmbeddedResource Include="AddWallet.resx">
       <DependentUpon>AddWallet.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <EmbeddedResource Include="SlotMachine.resx">
+      <DependentUpon>SlotMachine.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="InsertMoneyForm.resx">
       <DependentUpon>InsertMoneyForm.cs</DependentUpon>
